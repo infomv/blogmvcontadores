@@ -1,0 +1,16 @@
+Título da matéria
+Nome do tópico cadastrado
+24/11/2026
+
+Escreva aqui um resumo curto para abrir a matéria e aparecer no cartão.
+
+## Primeiro subtítulo
+
+Escreva aqui o texto da matéria. Veja o [nome da fonte](https://exemplo.com.br) para mais informações.
+
+- Primeiro item.
+- Segundo item.
+
+**Texto em negrito.**
+
+Para colocar uma imagem, use [Imagem1] em uma linha própria e inclua imagem1.png na mesma pasta.

@@ -1,0 +1,35 @@
+Reforma Tributária em novembro de 2026. Em que pé estamos?
+Reforma Tributária
+24/11/2026
+
+O ano de teste está chegando ao fim. Veja o que já funciona, o que muda em janeiro de 2027 e por que ICMS e ISS ainda fazem parte da rotina da empresa.
+
+## O que já está em andamento em 2026
+
+A [Lei Complementar nº 214/2025, arts. 343, 346 e 348](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm#art343) estabeleceu, para 2026, alíquotas de teste de **0,9% para a CBS** e **0,1% para o IBS estadual**. A lei dispensa o recolhimento dos novos tributos para os sujeitos passivos que cumprirem as obrigações acessórias aplicáveis. PIS e Cofins continuam sendo pagos em 2026 conforme as regras da transição.
+
+Os dados de IBS e CBS já começaram a entrar nos documentos fiscais. O [cronograma da Receita Federal, atualizado em 19 de novembro](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma) indica 3 de agosto para a NF-e e a NFC-e nas operações abrangidas pela regra geral e 1º de outubro para a NFS-e de serviços em geral sujeitos ao ISS. O calendário tem datas próprias para o Simples Nacional, determinados documentos e operações especiais.
+
+## O que muda em janeiro de 2027
+
+Segundo a [linha do tempo da Receita Federal](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/entenda), **a CBS substitui PIS e Cofins**, e o Imposto Seletivo começa a incidir nas hipóteses previstas na legislação. As alíquotas do IPI são reduzidas a zero, ressalvadas as exceções ligadas à Zona Franca de Manaus.
+
+No regime regular, a regra geral para 2027 e 2028 prevê **IBS de 0,10%**, dividido em **0,05% estadual** e **0,05% municipal**. Para a **CBS**, a lei manda aplicar a alíquota fixada para o período com redução de **0,1 ponto percentual**, com regra específica para combustíveis. Esses parâmetros estão nos [arts. 344 e 347 da LC nº 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm#art344).
+
+**O que ainda está pendente:** o TCU encaminhou ao Senado o cálculo de referência de **11,3%** para a CBS. Em 18 de novembro, a [Comissão de Assuntos Econômicos ainda discutia esse percentual](https://www12.senado.leg.br/noticias/materias/2026/11/18/cae-debate-reducao-da-sonegacao-como-saida-para-baixar-aliquota-da-futura-cbs). Na data desta edição, o percentual estava em análise. Segundo o [TCU](https://portal.tcu.gov.br/imprensa/noticias/presidente-do-tcu-entrega-ao-senado-acordao-sobre-aliquota-de-referencia-da-cbs), a alíquota de referência para 2027 deve ser fixada pelo Senado até 15 de dezembro de 2026.
+
+O **ICMS e o ISS continuam em vigor**. A [transição para o IBS](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/entenda) começa a reduzir gradualmente esses dois tributos em 2029, com extinção prevista para 2033.
+
+## E para quem é do Simples Nacional?
+
+A empresa pode permanecer com IBS e CBS na sistemática do Simples ou optar por apurar esses dois tributos pelo regime regular, mantendo os demais tributos no Simples. Para o primeiro semestre de 2027, a Receita informa que o prazo geral para a escolha do regime regular terminou em **30 de outubro de 2026**. Quem fez a opção pode cancelá-la até **20 de dezembro de 2026**, segundo a [orientação sobre a Resolução CGSN nº 194/2026](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade/).
+
+A [Receita Federal, ao explicar a Resolução CGSN nº 196/2026](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria/), também informou mudanças nas tabelas e no reconhecimento de receitas. Para quem usou o regime de caixa em 2026, a regra de transição manda incluir em dezembro de 2026 os valores ainda a receber de operações realizadas até o fim daquele ano.
+
+## O que conferir antes da virada
+
+- Confirme como a empresa vai apurar IBS e CBS em 2027.
+- Revise com o fornecedor do emissor os leiautes usados pela empresa e as datas de implantação.
+- Teste as operações mais comuns, como vendas, devoluções e remessas, com os cadastros fiscais revisados.
+
+Para ver como essa mudança aparece na nota de mercadorias, leia o guia de NF-e publicado nesta mesma edição.
