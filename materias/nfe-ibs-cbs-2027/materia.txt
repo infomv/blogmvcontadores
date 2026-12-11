@@ -4,13 +4,15 @@ NF-e
 
 Veja o que conferir no emissor e no XML da NF-e modelo 55, como escolher CST e cClassTrib e quais datas observar no Simples Nacional.
 
+**Atualizado em 11/12/2026.**
+
 ## Janeiro e março têm regras diferentes
 
-Para a **NF-e de mercadorias na regra geral**, o [cronograma oficial dos documentos fiscais eletrônicos](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma) já indica o início da obrigatoriedade em **3 de agosto de 2026** para as operações abrangidas. Ele também indica **1º de janeiro de 2027** para hipóteses específicas, como NF-e de importação e de combustíveis sujeitos à tributação monofásica.
+O [cronograma oficial dos documentos fiscais eletrônicos](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma) indica **3 de agosto de 2026** para a NF-e de mercadorias nas operações abrangidas pela regra geral. Há datas próprias para operações específicas. A NF-e de importação e a de combustíveis sujeitos à tributação monofásica, nas hipóteses abrangidas pelo ato, constam na etapa de **1º de janeiro de 2027**.
 
-Para empresas **optantes pelo Simples Nacional**, o [Ato Conjunto RFB/CGIBS nº 7/2026](https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=fbGtSAqS8Qo%3D) prevê **1º de março de 2027** para as hipóteses gerais do ato, entre elas a NF-e. O marco de **1º de janeiro** no § 1º do ato alcança determinadas hipóteses de **NFS-e**. Se a empresa do Simples escolheu apurar IBS e CBS pelo regime regular desde janeiro, confirme o tratamento de suas operações e o preenchimento com base no regime selecionado. O adiamento de uma obrigação documental deve ser lido junto às regras de apuração aplicáveis.
+Para os optantes pelo **Simples Nacional**, o [Ato Conjunto RFB/CGIBS nº 7/2026](https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=fbGtSAqS8Qo%3D) indica **1º de março de 2027** para as hipóteses gerais de emissão abrangidas pelo ato, entre elas a NF-e. O marco de **1º de janeiro** no § 1º alcança determinadas hipóteses de **NFS-e**. A opção pelo regime regular do IBS e da CBS, quando válida desde janeiro, produz efeitos na apuração a partir de janeiro. Confira o enquadramento e a data aplicável antes de parametrizar a emissão.
 
-O [aviso de 13 de novembro no Portal da NF-e](https://www.nfe.fazenda.gov.br/PORTAL/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=K1oEKcq8Bjs%3D&ehCTG=false) informa **14 de dezembro de 2026** como data de implantação em produção da **NT 2026.005 v1.00** para NF-e. Essa é a data anunciada para disponibilização técnica. Use o cronograma legal e a nota técnica aplicável para determinar quando cada preenchimento ou validação se torna exigível.
+A [Nota Técnica NF-e 2026.005, versão 1.01](https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=zSgnErINMF8%3D), prevê a implantação em produção dos campos do Simples Nacional em **14 de dezembro de 2026**. Essa é a data prevista para disponibilização técnica. Para a obrigatoriedade de emissão, consulte o cronograma legal. Para as validações de cada campo, confira a nota técnica.
 
 ## O que preencher por item
 
@@ -25,10 +27,16 @@ O [aviso de 13 de novembro no Portal da NF-e](https://www.nfe.fazenda.gov.br/POR
 
 Considere uma venda comum no **regime regular**, com **base de cálculo já apurada de R$ 1.000,00**, sem redução ou regime específico. Pela [tabela de classificação tributária do Portal da NF-e](https://www.nfe.fazenda.gov.br/PORTAl/listaConteudo.aspx?AspxAutoDetectCookieSupport=1&tipoConteudo=hXzemuyNHW4%3D), quando a operação se enquadrar em tributação integral, o exemplo usa **CST 000** e **cClassTrib 000001**.
 
-Pelo [art. 344 da LC nº 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm#art344), a parcela estadual do IBS é **R$ 0,50** e a municipal é **R$ 0,50**. O **IBS total é R$ 1,00**. Para a CBS, aplique a alíquota vigente para a operação conforme o [art. 347 da mesma lei](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm#art347). A alíquota-teste de **0,9%** era a prevista para 2026. Em 24/11/2026, os **11,3%** apresentados pelo TCU ainda eram uma referência [em análise no Senado](https://www12.senado.leg.br/noticias/materias/2026/11/18/cae-debate-reducao-da-sonegacao-como-saida-para-baixar-aliquota-da-futura-cbs).
+Para essa venda, o [art. 344 da LC nº 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm#art344) prevê **0,05% de IBS estadual** e **0,05% de IBS municipal**. Sobre a base do exemplo, são **R$ 0,50** de cada parcela, totalizando **R$ 1,00 de IBS**.
+
+A [Resolução do Senado Federal nº 61/2026](https://legis.senado.gov.br/sdleg-getter/documento/download/7f4d3873-8d5d-4886-9fa6-c94f650ae982?disposition=inline&rendition_principal=S) fixou a referência da CBS em **10,5%** para 2027. Com a redução transitória de **0,1 ponto percentual** prevista no [art. 347 da mesma lei](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm#art347), a **CBS da regra geral é de 10,4%**, o que resulta em **R$ 104,00** no exemplo.
 
 ## Como preparar a emissão
 
-Confira primeiro **o regime da empresa, a operação e a versão do emissor**. Para o Simples com recolhimento pelo DAS, a [Receita Federal informa](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/pgdas-d-e-atualizado-para-atender-a-reforma-tributaria-a-partir-de-novembro-de-2026) que os dados do PGDAS-D serão usados na determinação das alíquotas efetivas de IBS e CBS a informar nos documentos aplicáveis. Por isso, o exemplo de IBS do regime regular serve para entender os campos, enquanto a empresa do Simples precisa seguir os percentuais e regras do próprio enquadramento.
+Confira primeiro **o regime da empresa, a operação e a versão do emissor**. A [NT 2026.005 v1.01](https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=zSgnErINMF8%3D#page=6) separa os grupos a preencher por regime. Confira no emissor qual situação se aplica:
+
+- **Simples Nacional com IBS e CBS no DAS (CRT 1):** o leiaute prevê os grupos do Simples para IBS e CBS, conforme a situação aplicável. A [Receita Federal](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/pgdas-d-e-atualizado-para-atender-a-reforma-tributaria-a-partir-de-novembro-de-2026) informa que os dados do PGDAS-D serão usados para determinar as alíquotas efetivas a informar nos documentos aplicáveis.
+- **Simples com excesso de sublimite, sem opção pelo regime regular de IBS e CBS (CRT 2):** o quadro da NT prevê o IBS nos campos do regime regular e a CBS no grupo do Simples, com alíquota zero no campo regular da CBS. Confira também as regras específicas da operação.
+- **Simples com opção pelo regime regular de IBS e CBS (CRT 1 ou 2):** o quadro da NT prevê o indicador de regime e os grupos do IBS estadual, do IBS municipal e da CBS conforme o CST e as demais validações aplicáveis.
 
 Em homologação, teste uma **venda comum**, uma **devolução** e uma **operação com tratamento especial**, se fizerem parte da rotina. Em cada teste, revise CST, cClassTrib e os grupos do XML exigidos para a operação. Mantenha também o preenchimento do **ICMS**, conforme a legislação aplicável durante a transição.
