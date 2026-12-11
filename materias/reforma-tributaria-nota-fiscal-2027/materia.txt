@@ -1,0 +1,38 @@
+Reforma Tributária: o que muda na sua nota fiscal em 2027?
+Reforma Tributária
+11/12/2026
+
+A CBS substitui o PIS e a Cofins em janeiro de 2027. O Senado fixou a alíquota de referência em 10,5%. Na regra geral de tributação integral pelo regime regular, a transição leva a CBS a 10,4%, com mais 0,1% de IBS. Veja como entender esses percentuais e o que conferir antes de emitir.
+
+## Por que o Senado fala em 10,5% e a nota pode mostrar 10,4% de CBS?
+
+O art. 1º da [Resolução do Senado Federal nº 61/2026](https://legis.senado.gov.br/sdleg-getter/documento/download/7f4d3873-8d5d-4886-9fa6-c94f650ae982?disposition=inline&rendition_principal=S) fixou em **10,5% a alíquota de referência da CBS para 2027**. A resolução foi aprovada e promulgada.
+
+O **art. 347** da [Lei Complementar nº 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm#art347) determina uma redução transitória de **0,1 ponto percentual** na CBS, observadas as exceções legais. Assim, para 2027, a **alíquota-padrão da CBS fica em 10,4%**. Pelo **art. 344** da [mesma lei](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm#art344), o IBS tem alíquota geral de **0,10%**, dividida em **0,05% estadual** e **0,05% municipal**. Na nota, CBS e IBS são informados em campos próprios.
+
+[Imagem1|Tributação integral no regime regular em 2027: CBS de 10,40% e IBS de 0,10%, dividido entre estado e município.]
+
+Em uma venda ou prestação de serviço que siga essa regra geral, uma **base de cálculo já apurada de R$ 1.000,00** resulta em **R$ 104,00 de CBS** e **R$ 1,00 de IBS**, sendo R$ 0,50 estadual e R$ 0,50 municipal. O exemplo ilustra o cálculo dos dois tributos sobre essa base. Para precificar uma operação real, confira o enquadramento, os tributos aplicáveis e os créditos admitidos no seu regime.
+
+## O que muda na nota fiscal?
+
+A CBS assume o lugar do PIS e da Cofins a partir de janeiro. O **ICMS e o ISS continuam na transição**, conforme a [linha do tempo da Receita Federal](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/entenda). Em uma mesma operação, pode ser preciso manter os campos dos tributos antigos que ainda se aplicam e preencher os grupos de IBS e CBS exigidos pelo leiaute.
+
+Na **NF-e e na NFC-e**, revise a situação tributária de cada item. O **CST** identifica o tratamento geral do IBS e da CBS, e o **cClassTrib** detalha o enquadramento da operação. Consulte a [tabela oficial de classificação tributária da SVRS](https://dfe-portal.svrs.rs.gov.br/Dfe/ClassificacaoTributaria). Use a descrição do produto e a natureza da operação junto com o NCM para verificar se algum tratamento específico se aplica.
+
+Na **NFS-e**, confira a classificação do serviço, o tratamento aplicável ao IBS e à CBS e os campos disponíveis no emissor utilizado. Veja a data exigida para cada documento e situação no [cronograma oficial da Receita Federal](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma). A entrada da CBS em janeiro e a obrigatoriedade de certos campos nos documentos seguem calendários próprios.
+
+## Toda empresa vai usar a mesma alíquota?
+
+Os percentuais da imagem correspondem à **tributação integral no regime regular**. A [Lei Complementar nº 214/2025](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm) prevê operações com redução, alíquota zero ou regime específico. A classificação depende das características do produto ou serviço e das condições previstas na legislação.
+
+Para a empresa do **Simples Nacional** que recolhe os novos tributos dentro do regime, a apuração segue as regras do **DAS**, com a composição prevista para a transição. Se a empresa optou pelo **regime regular de IBS e CBS**, esses dois tributos são apurados fora do DAS e os demais seguem no Simples, conforme o [manual oficial da Receita Federal](https://www8.receita.fazenda.gov.br/simplesnacional/Arquivos/manual/Manual%20op%C3%A7%C3%A3o%20regime%20regular%20IBS%20e%20CBS%20no%20Simples%20Nacional.pdf).
+
+## O que conferir antes de emitir em 2027?
+
+- **Regime da empresa.** Verifique como o IBS e a CBS serão apurados e em que data o leiaute será exigido para cada documento emitido.
+- **Cadastro dos produtos e serviços.** Revise as descrições, os códigos e o tratamento tributário das operações que a empresa pratica.
+- **Configuração do emissor.** Confira com o fornecedor do sistema onde preencher os códigos, como revisar os cálculos e como validar os dados no XML.
+- **Teste e preço.** Faça testes em homologação quando o ambiente estiver disponível e avalie separadamente o efeito da mudança sobre os preços e as margens.
+
+**Conte com a orientação da MV Contadores** para entender o que muda na sua empresa e preparar a emissão de 2027. Atendimento pelo telefone (91) 3249-1682 ou pelo e-mail atendimento@mvcontadores.com.br.
